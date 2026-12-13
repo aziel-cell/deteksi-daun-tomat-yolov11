@@ -58,7 +58,7 @@ if uploaded_file is not None:
     )
 
       OUTPUT_DIR = "hasil_testing"
-os.makedirs(OUTPUT_DIR, exist_ok=True)
+      os.makedirs(OUTPUT_DIR, exist_ok=True)
 
     # Simpan otomatis ke folder hasil_testing/
     save_name = f"hasil_{uploaded_file.name}"
