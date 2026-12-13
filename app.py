@@ -62,7 +62,7 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 
     # Simpan otomatis ke folder hasil_testing/
     save_name = f"hasil_{uploaded_file.name}"
-save_path = os.path.join(OUTPUT_DIR, save_name)
+    save_path = os.path.join(OUTPUT_DIR, save_name)
     annotated_img.save(save_path)
     st.success(f"Gambar hasil testing tersimpan di: `{save_path}`")
 
